@@ -1,0 +1,57 @@
+
+📊 RÉSUMÉ DES EXPÉRIMENTATIONS
+
+Dataset:
+  • 1,670 observations (2010-2023)
+  • 12 départements Nouvelle-Aquitaine
+  • 10 cultures analysées
+  • 11 features (climat, sol, pratiques)
+
+PARTIE 1 - Ensemble Learning:
+  
+  Random Forest:
+    ✓ R² Test: 0.8680
+    ✓ RMSE: 10.34 q/ha
+    ✓ MAE: 7.33 q/ha
+    ✓ CV Score: 0.8535 ± 0.0189
+  
+  Gradient Boosting:
+    ✓ R² Test: 0.9511
+    ✓ RMSE: 6.29 q/ha
+    ✓ MAE: 4.01 q/ha
+    ✓ CV Score: 0.9450 ± 0.0051
+  
+  Top 3 Features:
+    1. crop_encoded: 0.5902
+    2. area_ha: 0.2245
+    3. year: 0.0503
+
+PARTIE 2 - Clustering Territorial:
+  
+  K-Means (K=3):
+    ✓ 12 départements regroupés en 3 typologies
+    ✓ Silhouette score: 0.2832
+  
+  Hierarchical Clustering:
+    ✓ Method: Ward linkage
+    ✓ 3 clusters cohérents identifiés
+
+PARTIE 3 - Multi-Objective Optimization:
+  
+  Pareto Optimization:
+    ✓ 100 solutions évaluées
+    ✓ 20 solutions Pareto-optimales (20.0%)
+    ✓ Objectifs: Yield (max), Profit (max), Environment (min)
+    
+  Solutions Pareto moyennes:
+    • Yield: 78.3 ± 13.0 q/ha
+    • Profit: 721787 ± 362300 €
+    • Env Impact: 0.219 ± 0.158
+
+Fichiers générés:
+   results_ensemble_learning.csv
+   results_territorial_clustering.csv
+   results_pareto_optimization.csv
+   section_IV_results_complete.png
+
+ Tous les résultats sont prêts pour votre Section IV !

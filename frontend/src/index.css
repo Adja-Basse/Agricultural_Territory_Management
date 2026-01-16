@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-agri-green: #2D5A27;
+  --color-agri-light: #F0F7EF;
+  --color-agri-gold: #D4AF37;
+}
+
+@utility agri-gradient {
+  background: linear-gradient(135deg, #2D5A27 0%, #1a3a17 100%);
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@utility glass-dark {
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 agri-gradient text-white rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95 font-medium;
+  }
+
+  .card {
+    @apply glass p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow;
+  }
+}
